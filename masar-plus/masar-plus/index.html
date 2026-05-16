@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مسار+ | اكتشف تخصصك المثالي</title>
+    <meta name="description" content="نظام استبيانات ذكي يساعدك على اكتشاف التخصص الجامعي الأنسب لقدراتك واهتماماتك من خلال مرحلتين من التحليل المتقدم.">
+    <meta name="keywords" content="تخصص جامعي, اختيار تخصص, استبيان مهني, مسار مهني, توجيه طلاب">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="app"></div>
+
+    <!-- AI Settings Modal -->
+    <div id="settingsModal" class="modal">
+      <div class="modal-content">
+        <h2 style="margin-top:0" id="settingsTitle">إعدادات الذكاء الاصطناعي</h2>
+        <p id="settingsDesc">أدخل مفتاح Google Gemini API لتفعيل الدردشة الحية مع الذكاء الاصطناعي:</p>
+        <input type="password" id="apiKeyInput" placeholder="AIza..." class="ai-qa__input" style="width:100%;margin-bottom:1rem;box-sizing:border-box;">
+        <div style="display:flex;gap:1rem;justify-content:flex-end">
+          <button class="btn btn--secondary" id="closeSettings">إلغاء</button>
+          <button class="btn btn--primary" id="saveSettings">حفظ المفتاح</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

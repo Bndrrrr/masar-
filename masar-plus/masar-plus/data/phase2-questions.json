@@ -1,0 +1,87 @@
+{
+  "it": [
+    {"id":"t1","text":{"ar":"هل تستمتع بكتابة الأكواد وتطوير البرامج؟","en":"Do you enjoy writing code and developing software?"},"type":"likert","labels":{"ar":["أبداً","قليلاً","أحياناً","نعم","أعشقها"],"en":["Never","A little","Sometimes","Yes","I love it"]},"spec_weights":{"software_eng":[0,1,2,4,5],"comp_science":[0,1,2,4,5],"cybersecurity":[0,0,1,2,3]}},
+    {"id":"t2","text":{"ar":"ما الذي يجذبك أكثر في عالم التقنية؟","en":"What attracts you most in the tech world?"},"type":"single","options":[
+      {"text":{"ar":"🔌 الأجهزة والهاردوير والإلكترونيات","en":"🔌 Hardware & electronics"},"weights":{"comp_eng":5,"network_eng":2}},
+      {"text":{"ar":"📱 البرمجة وتطوير التطبيقات","en":"📱 Programming & app development"},"weights":{"software_eng":5,"comp_science":3}},
+      {"text":{"ar":"🌐 الشبكات والسيرفرات","en":"🌐 Networks & servers"},"weights":{"network_eng":5,"cybersecurity":3}},
+      {"text":{"ar":"📊 إدارة البيانات والنظم","en":"📊 Data & systems management"},"weights":{"info_systems":5}},
+      {"text":{"ar":"🛡️ حماية الأنظمة من الاختراق","en":"🛡️ Protecting systems from hacking"},"weights":{"cybersecurity":5,"cyber_ops":4}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"info_systems":1}}
+    ]},
+    {"id":"t3","text":{"ar":"هل يثير اهتمامك مجال أمن المعلومات والحماية السيبرانية؟","en":"Are you interested in information security and cyber protection?"},"type":"likert","labels":{"ar":["لا","قليلاً","ممكن","مهتم","جداً"],"en":["No","A little","Maybe","Interested","Very"]},"spec_weights":{"cybersecurity":[0,1,2,4,5],"cyber_ops":[0,1,2,4,5]}}
+  ],
+  "business": [
+    {"id":"b1","text":{"ar":"هل تحب التعامل مع الأرقام والبيانات المالية؟","en":"Do you like working with numbers and financial data?"},"type":"likert","labels":{"ar":["أبداً","قليلاً","أحياناً","نعم","أعشقها"],"en":["Never","A little","Sometimes","Yes","I love it"]},"spec_weights":{"accounting":[0,1,2,4,5],"banking_finance":[0,1,2,4,5],"business_analytics":[0,1,2,5,5]}},
+    {"id":"b2","text":{"ar":"أي دور يناسبك أكثر في عالم الأعمال؟","en":"Which business role fits you best?"},"type":"single","options":[
+      {"text":{"ar":"👔 قيادة الفرق وإدارة العمليات","en":"👔 Leading teams & managing operations"},"weights":{"management":5,"entrepreneurship":3}},
+      {"text":{"ar":"📢 التسويق وجذب العملاء","en":"📢 Marketing & attracting customers"},"weights":{"marketing":5}},
+      {"text":{"ar":"💵 إدارة الأموال والاستثمارات","en":"💵 Managing money & investments"},"weights":{"banking_finance":5,"islamic_finance":4}},
+      {"text":{"ar":"🚀 تأسيس مشاريع جديدة","en":"🚀 Starting new businesses"},"weights":{"entrepreneurship":5}},
+      {"text":{"ar":"📊 تحليل البيانات واتخاذ القرارات","en":"📊 Analyzing data & making decisions"},"weights":{"business_analytics":5}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"management":1}}
+    ]}
+  ],
+  "engineering": [
+    {"id":"e1","text":{"ar":"ما الذي تحب تصميمه أو بناءه؟","en":"What do you enjoy designing or building?"},"type":"single","options":[
+      {"text":{"ar":"🏛️ المباني والمنشآت","en":"🏛️ Buildings & structures"},"weights":{"architecture":5,"civil_eng":3}},
+      {"text":{"ar":"🛋️ المساحات الداخلية والديكور","en":"🛋️ Interior spaces & decor"},"weights":{"interior_arch":5}},
+      {"text":{"ar":"⚙️ الآلات والمحركات","en":"⚙️ Machines & engines"},"weights":{"mech_eng":5}},
+      {"text":{"ar":"⚡ الدوائر الكهربائية وأنظمة الطاقة","en":"⚡ Circuits & energy systems"},"weights":{"elec_eng":5,"telecom_eng":4}},
+      {"text":{"ar":"🏭 أنظمة المصانع والتحكم الآلي","en":"🏭 Factory systems & automation"},"weights":{"process_control":5,"industrial_tech":4}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"civil_eng":1}}
+    ]},
+    {"id":"e2","text":{"ar":"هل تحب العمل في المصانع وتشغيل الأنظمة الآلية؟","en":"Do you enjoy working in factories and operating automated systems?"},"type":"likert","labels":{"ar":["لا","قليلاً","ممكن","مهتم","جداً"],"en":["No","A little","Maybe","Interested","Very"]},"spec_weights":{"process_control":[0,1,2,4,5],"industrial_tech":[0,1,2,4,5],"mech_eng":[0,0,1,2,3]}}
+  ],
+  "science": [
+    {"id":"s1","text":{"ar":"أي نوع من العلوم يستهويك أكثر؟","en":"Which type of science interests you most?"},"type":"single","options":[
+      {"text":{"ar":"🌌 الفيزياء والكون والطاقة","en":"🌌 Physics, universe & energy"},"weights":{"physics":5}},
+      {"text":{"ar":"🧪 الكيمياء والتفاعلات","en":"🧪 Chemistry & reactions"},"weights":{"chemistry":5}},
+      {"text":{"ar":"🧬 الأحياء والكائنات الحية","en":"🧬 Biology & living organisms"},"weights":{"biology":5}},
+      {"text":{"ar":"📐 الرياضيات والمنطق المجرد","en":"📐 Mathematics & abstract logic"},"weights":{"math":5,"actuarial_science":3}},
+      {"text":{"ar":"📈 الإحصاء وتحليل البيانات","en":"📈 Statistics & data analysis"},"weights":{"data_science":5,"actuarial_science":4}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"math":1}}
+    ]},
+    {"id":"s2","text":{"ar":"هل تحب استخدام الإحصاء والأرقام للتنبؤ بالمستقبل؟","en":"Do you like using statistics and numbers to predict the future?"},"type":"likert","labels":{"ar":["أبداً","قليلاً","أحياناً","نعم","أعشقها"],"en":["Never","A little","Sometimes","Yes","I love it"]},"spec_weights":{"actuarial_science":[0,1,2,4,5],"data_science":[0,1,2,4,5]}}
+  ],
+  "arts": [
+    {"id":"a1","text":{"ar":"في أي مجال إبداعي تجد نفسك؟","en":"In which creative field do you find yourself?"},"type":"single","options":[
+      {"text":{"ar":"📰 الصحافة والإعلام الرقمي","en":"📰 Journalism & digital media"},"weights":{"mass_comm":5}},
+      {"text":{"ar":"🌍 السياحة والسفر والفنادق","en":"🌍 Tourism, travel & hotels"},"weights":{"tourism":5}},
+      {"text":{"ar":"📝 الأدب العربي والشعر","en":"📝 Arabic literature & poetry"},"weights":{"arabic_lit":5}},
+      {"text":{"ar":"🇬🇧 اللغة الإنجليزية والترجمة","en":"🇬🇧 English language & translation"},"weights":{"english_lit":5}},
+      {"text":{"ar":"🕌 الدراسات الإسلامية والشريعة","en":"🕌 Islamic studies & Sharia"},"weights":{"islamic_studies":5}},
+      {"text":{"ar":"🎨 الفنون والتصميم الجرافيكي","en":"🎨 Arts & graphic design"},"weights":{"arts_design":5}},
+      {"text":{"ar":"🏛️ التاريخ والحضارات","en":"🏛️ History & civilizations"},"weights":{"history":5}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"arabic_lit":1}}
+    ]}
+  ],
+  "law": [
+    {"id":"l1","text":{"ar":"ما الذي يجذبك في مجال القانون؟","en":"What attracts you to the field of law?"},"type":"single","options":[
+      {"text":{"ar":"⚖️ الدفاع عن حقوق الناس","en":"⚖️ Defending people's rights"},"weights":{"law":5}},
+      {"text":{"ar":"📜 صياغة العقود والقوانين","en":"📜 Drafting contracts & laws"},"weights":{"law":5}},
+      {"text":{"ar":"🏛️ العمل في القضاء والمحاكم","en":"🏛️ Working in courts & judiciary"},"weights":{"law":5}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"law":1}}
+    ]}
+  ],
+  "health": [
+    {"id":"h1","text":{"ar":"أي مجال صحي يناسبك أكثر؟","en":"Which health field suits you best?"},"type":"single","options":[
+      {"text":{"ar":"👨‍⚕️ رعاية المرضى والتمريض","en":"👨‍⚕️ Patient care & nursing"},"weights":{"nursing":5}},
+      {"text":{"ar":"🔬 التحاليل والمختبرات الطبية","en":"🔬 Medical tests & lab work"},"weights":{"lab_science":5}},
+      {"text":{"ar":"💊 الأدوية والصيدلة","en":"💊 Medicine & pharmacy"},"weights":{"pharmacy":5}},
+      {"text":{"ar":"📷 التصوير الطبي والأشعة","en":"📷 Medical imaging & radiology"},"weights":{"radiology":5}},
+      {"text":{"ar":"🏋️ الرياضة واللياقة البدنية","en":"🏋️ Sports & physical fitness"},"weights":{"physical_ed":5}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"nursing":1}}
+    ]}
+  ],
+  "applied": [
+    {"id":"ap1","text":{"ar":"أي تخصص تطبيقي يناسبك؟ (دبلوم مشارك — سنتين)","en":"Which applied program suits you? (Associate diploma — 2 years)"},"type":"single","options":[
+      {"text":{"ar":"🗂️ إدارة المكاتب والسكرتارية","en":"🗂️ Office management & secretarial"},"weights":{"office_mgmt":5}},
+      {"text":{"ar":"📊 إدارة الأعمال (مسار سريع)","en":"📊 Business admin (fast track)"},"weights":{"applied_business":5}},
+      {"text":{"ar":"🧾 المحاسبة التطبيقية","en":"🧾 Applied accounting"},"weights":{"applied_accounting":5}},
+      {"text":{"ar":"🛡️ عمليات الأمن السيبراني","en":"🛡️ Cybersecurity operations"},"weights":{"cyber_ops":5}},
+      {"text":{"ar":"🏭 تكنولوجيا الهندسة الصناعية","en":"🏭 Industrial engineering tech"},"weights":{"industrial_tech":5}},
+      {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"applied_business":1}}
+    ]}
+  ]
+}

@@ -1,0 +1,78 @@
+[
+  {"id":"q1","category":{"ar":"شخصيتك","en":"Your Personality"},"text":{"ar":"كيف تصف نفسك؟ اختر الصفات الأقرب لشخصيتك:","en":"How would you describe yourself? Pick the traits closest to you:"},"type":"multi-select","options":[
+    {"text":{"ar":"🧠 تحليلي ومنطقي","en":"🧠 Analytical & logical"},"weights":{"it":3,"engineering":3,"science":3}},
+    {"text":{"ar":"🎨 مبدع وخيالي","en":"🎨 Creative & imaginative"},"weights":{"arts":4,"engineering":2}},
+    {"text":{"ar":"💬 اجتماعي وأحب التواصل","en":"💬 Social & communicative"},"weights":{"business":3,"arts":2,"law":2}},
+    {"text":{"ar":"🔧 عملي وأحب الأشياء الملموسة","en":"🔧 Hands-on & practical"},"weights":{"engineering":4,"applied":3,"health":2}},
+    {"text":{"ar":"❤️ إنساني وأحب مساعدة الناس","en":"❤️ Caring & love helping people"},"weights":{"health":4,"law":3}},
+    {"text":{"ar":"📋 منظم وأحب التخطيط","en":"📋 Organized & love planning"},"weights":{"business":4,"applied":2}}
+  ]},
+
+  {"id":"q2","category":{"ar":"المواد الدراسية","en":"Favorite Subjects"},"text":{"ar":"ما المواد التي تستمتع بدراستها؟ (اختر كل ما يناسبك)","en":"Which subjects do you enjoy? (Pick all that apply)"},"type":"multi-select","options":[
+    {"text":{"ar":"📐 الرياضيات","en":"📐 Mathematics"},"weights":{"engineering":3,"it":3,"business":2,"science":3}},
+    {"text":{"ar":"⚡ الفيزياء","en":"⚡ Physics"},"weights":{"engineering":4,"science":4}},
+    {"text":{"ar":"🧬 الأحياء","en":"🧬 Biology"},"weights":{"health":5,"science":3}},
+    {"text":{"ar":"🧪 الكيمياء","en":"🧪 Chemistry"},"weights":{"science":5,"engineering":3,"health":2}},
+    {"text":{"ar":"📖 اللغات والأدب","en":"📖 Languages & Literature"},"weights":{"arts":5,"law":3}},
+    {"text":{"ar":"💻 الحاسب الآلي","en":"💻 Computer Science"},"weights":{"it":5,"engineering":2}},
+    {"text":{"ar":"📚 التاريخ والاجتماعيات","en":"📚 History & Social Studies"},"weights":{"arts":3,"law":4}},
+    {"text":{"ar":"🎨 التربية الفنية","en":"🎨 Art & Design"},"weights":{"arts":5,"engineering":1}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"applied":2}}
+  ]},
+
+  {"id":"q2_arts_followup","showIf":{"questionId":"q2","value":7},"category":{"ar":"الفنون","en":"Arts"},"text":{"ar":"أي نوع من الفنون يجذبك أكثر؟","en":"Which type of art attracts you most?"},"type":"single","options":[
+    {"text":{"ar":"🖌️ الفنون التشكيلية والرسم","en":"🖌️ Fine arts & drawing"},"weights":{"arts_design":5}},
+    {"text":{"ar":"🖥️ التصميم الرقمي والجرافيك","en":"🖥️ Digital design & graphics"},"weights":{"arts_design":4,"it":2}},
+    {"text":{"ar":"🏛️ العمارة والتصميم المعماري","en":"🏛️ Architecture & structural design"},"weights":{"architecture":5,"interior_arch":4}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"arts":1}}
+  ]},
+
+  {"id":"q2_health_followup","showIf":{"questionId":"q2","value":2},"category":{"ar":"العلوم الحيوية","en":"Life Sciences"},"text":{"ar":"ما الذي يثير اهتمامك في الأحياء؟","en":"What interests you most in Biology?"},"type":"single","options":[
+    {"text":{"ar":"🏥 جسم الإنسان والطب","en":"🏥 Human body & medicine"},"weights":{"health":5,"nursing":3}},
+    {"text":{"ar":"🔬 المختبرات والتحاليل","en":"🔬 Labs & analysis"},"weights":{"lab_science":5}},
+    {"text":{"ar":"🌿 البيئة والكائنات الحية","en":"🌿 Environment & living organisms"},"weights":{"biology":5}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"science":1}}
+  ]},
+
+  {"id":"q3","category":{"ar":"الهوايات","en":"Hobbies"},"text":{"ar":"ماذا تفعل عادةً في وقت فراغك؟","en":"What do you usually do in your free time?"},"type":"multi-select","options":[
+    {"text":{"ar":"🧩 حل الألغاز والتفكير المنطقي","en":"🧩 Solving puzzles & logical thinking"},"weights":{"it":3,"engineering":2,"science":2}},
+    {"text":{"ar":"📖 القراءة والكتابة","en":"📖 Reading & writing"},"weights":{"arts":3,"law":3}},
+    {"text":{"ar":"🔧 إصلاح الأشياء وتفكيكها","en":"🔧 Fixing & taking things apart"},"weights":{"engineering":4,"applied":3}},
+    {"text":{"ar":"🤝 العمل التطوعي ومساعدة الناس","en":"🤝 Volunteering & helping people"},"weights":{"health":4,"law":2}},
+    {"text":{"ar":"📱 استخدام التطبيقات والتقنية","en":"📱 Using apps & technology"},"weights":{"it":4}},
+    {"text":{"ar":"📊 التخطيط وتنظيم الأشياء","en":"📊 Planning & organizing things"},"weights":{"business":4}},
+    {"text":{"ar":"🎨 الرسم أو التصميم","en":"🎨 Drawing or designing"},"weights":{"arts":4}},
+    {"text":{"ar":"🏋️ الرياضة واللياقة البدنية","en":"🏋️ Sports & fitness"},"weights":{"health":3}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"applied":1}}
+  ]},
+
+  {"id":"q4","category":{"ar":"التقنية","en":"Technology"},"text":{"ar":"ما مدى اهتمامك بالتقنية والحاسوب والبرمجة؟","en":"How interested are you in technology, computers, and coding?"},"type":"likert","labels":{"ar":["لا يهمني","قليلاً","متوسط","مهتم","شغوف جداً"],"en":["Not at all","A little","Moderate","Interested","Very passionate"]},"field_weights":{"it":[0,1,2,4,5],"engineering":[0,0,1,2,3]}},
+
+  {"id":"q5","category":{"ar":"بيئة العمل","en":"Work Environment"},"text":{"ar":"في أي بيئة عمل تتخيل نفسك مستقبلاً؟","en":"What kind of work environment do you see yourself in?"},"type":"single","options":[
+    {"text":{"ar":"🏢 مكتب في شركة أو بنك","en":"🏢 Office in a company or bank"},"weights":{"business":5,"it":2}},
+    {"text":{"ar":"🏗️ موقع بناء أو مصنع","en":"🏗️ Construction site or factory"},"weights":{"engineering":5,"applied":4}},
+    {"text":{"ar":"🏥 مستشفى أو عيادة","en":"🏥 Hospital or clinic"},"weights":{"health":5}},
+    {"text":{"ar":"💻 من البيت أو عن بعد","en":"💻 From home or remotely"},"weights":{"it":5,"arts":3}},
+    {"text":{"ar":"🏛️ محكمة أو مكتب قانوني","en":"🏛️ Court or law office"},"weights":{"law":5}},
+    {"text":{"ar":"🎓 جامعة أو مركز أبحاث","en":"🎓 University or research center"},"weights":{"science":5,"arts":2}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"applied":2}}
+  ]},
+
+  {"id":"q6","category":{"ar":"الطموح المهني","en":"Career Ambition"},"text":{"ar":"أيهما أقرب لطموحك؟","en":"Which is closest to your ambition?"},"type":"single","options":[
+    {"text":{"ar":"🚀 أبدأ مشروعي الخاص","en":"🚀 Start my own business"},"weights":{"business":5,"it":2}},
+    {"text":{"ar":"🔬 أكتشف أشياء جديدة وأبحث","en":"🔬 Discover new things & research"},"weights":{"science":5,"engineering":2}},
+    {"text":{"ar":"🏗️ أبني وأصمم أشياء ملموسة","en":"🏗️ Build & design tangible things"},"weights":{"engineering":5,"applied":3}},
+    {"text":{"ar":"❤️ أخدم الناس وأساعدهم","en":"❤️ Serve people & help them"},"weights":{"health":5,"law":3}},
+    {"text":{"ar":"💰 أحقق دخل عالي وأستثمر","en":"💰 Earn high income & invest"},"weights":{"business":4,"it":3,"engineering":2}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"arts":2,"applied":2}}
+  ]},
+
+  {"id":"q7","category":{"ar":"المهارات","en":"Skills"},"text":{"ar":"ما هي نقطة قوتك الأساسية؟","en":"What is your main strength?"},"type":"single","options":[
+    {"text":{"ar":"🧮 التعامل مع الأرقام والحسابات","en":"🧮 Working with numbers & calculations"},"weights":{"business":4,"science":3,"engineering":2}},
+    {"text":{"ar":"💡 التفكير الإبداعي وحل المشكلات","en":"💡 Creative thinking & problem solving"},"weights":{"it":4,"engineering":3,"arts":2}},
+    {"text":{"ar":"🗣️ التواصل والإقناع","en":"🗣️ Communication & persuasion"},"weights":{"business":3,"law":4,"arts":2}},
+    {"text":{"ar":"🤲 الصبر والعناية بالتفاصيل","en":"🤲 Patience & attention to detail"},"weights":{"health":4,"science":3}},
+    {"text":{"ar":"⚡ السرعة والتعلم الذاتي","en":"⚡ Quick learning & self-study"},"weights":{"it":3,"applied":3}},
+    {"text":{"ar":"🤷 لا شيء مما سبق","en":"🤷 None of the above"},"weights":{"applied":2}}
+  ]}
+]

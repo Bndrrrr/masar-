@@ -1,0 +1,89 @@
+[
+  {
+    "id": "ob_level",
+    "category": {"ar": "مرحلتك الدراسية", "en": "Education Level"},
+    "text": {"ar": "أهلاً بك في مسار+! أولاً، أخبرنا عن مرحلتك الدراسية الحالية:", "en": "Welcome to Masar+! First, tell us about your current education level:"},
+    "type": "single",
+    "options": [
+      {"text": {"ar": "🎓 طالب جامعي", "en": "🎓 University Student"}, "value": "university"},
+      {"text": {"ar": "🏫 طالب مدرسة", "en": "🏫 School Student"}, "value": "school"}
+    ]
+  },
+
+  {
+    "id": "ob_uni_major",
+    "showIf": {"questionId": "ob_level", "value": 0},
+    "category": {"ar": "تخصصك الحالي", "en": "Current Major"},
+    "text": {"ar": "ما هو تخصصك الجامعي الحالي؟", "en": "What is your current university major?"},
+    "type": "text"
+  },
+  {
+    "id": "ob_uni_why",
+    "showIf": {"questionId": "ob_level", "value": 0},
+    "category": {"ar": "سبب التغيير", "en": "Reason for Change"},
+    "text": {"ar": "لماذا تفكر في تغيير تخصصك أو استكشاف تخصصات أخرى؟", "en": "Why are you thinking about changing your major or exploring other options?"},
+    "type": "single",
+    "options": [
+      {"text": {"ar": "لم أشعر بالشغف تجاه تخصصي الحالي", "en": "I don't feel passionate about my current major"}},
+      {"text": {"ar": "أريد معرفة فرص العمل المتاحة أكثر", "en": "I want to know about more career opportunities"}},
+      {"text": {"ar": "أجد صعوبة في المواد الدراسية", "en": "I find the coursework too difficult"}},
+      {"text": {"ar": "أريد تخصصاً يناسب مهاراتي الحقيقية", "en": "I want a major that matches my real skills"}}
+    ]
+  },
+  {
+    "id": "ob_uni_interests",
+    "showIf": {"questionId": "ob_level", "value": 0},
+    "category": {"ar": "اهتماماتك", "en": "Your Interests"},
+    "text": {"ar": "ما هي المجالات التي تثير اهتمامك فعلاً؟ (اختر أكثر من خيار)", "en": "What fields actually interest you? (Choose more than one)"},
+    "type": "multi-select",
+    "options": [
+      {"text": {"ar": "💻 التقنية والبرمجة", "en": "💻 Technology & Programming"}},
+      {"text": {"ar": "📊 الأعمال والتجارة", "en": "📊 Business & Commerce"}},
+      {"text": {"ar": "⚙️ الهندسة والبناء", "en": "⚙️ Engineering & Construction"}},
+      {"text": {"ar": "🔬 العلوم والمختبرات", "en": "🔬 Science & Labs"}},
+      {"text": {"ar": "🏥 الصحة والطب", "en": "🏥 Health & Medicine"}},
+      {"text": {"ar": "🎨 الفنون والأدب", "en": "🎨 Arts & Literature"}},
+      {"text": {"ar": "⚖️ القانون والحقوق", "en": "⚖️ Law & Legal"}}
+    ]
+  },
+
+  {
+    "id": "ob_school_stage",
+    "showIf": {"questionId": "ob_level", "value": 1},
+    "category": {"ar": "المرحلة المدرسية", "en": "School Stage"},
+    "text": {"ar": "في أي مرحلة دراسية أنت الآن؟", "en": "What school stage are you currently in?"},
+    "type": "single",
+    "options": [
+      {"text": {"ar": "📚 المرحلة الإعدادية (المتوسطة)", "en": "📚 Middle School (Preparatory)"}, "value": "middle"},
+      {"text": {"ar": "📖 المرحلة الثانوية", "en": "📖 High School"}, "value": "high"}
+    ]
+  },
+
+  {
+    "id": "ob_middle_track",
+    "showIf": {"questionId": "ob_school_stage", "value": 0},
+    "category": {"ar": "اختيار المسار", "en": "Choose Your Track"},
+    "text": {"ar": "ممتاز! بعد الإعدادية، ستختار مسارك في الثانوية. ما المسار الذي يستهويك؟", "en": "Great! After middle school, you'll choose your high school track. Which one interests you?"},
+    "type": "single",
+    "options": [
+      {"text": {"ar": "🔬 علمي — الرياضيات والعلوم", "en": "🔬 Scientific — Math & Sciences"}, "value": "scientific"},
+      {"text": {"ar": "📖 أدبي — اللغات والعلوم الإنسانية", "en": "📖 Literary — Languages & Humanities"}, "value": "literary"},
+      {"text": {"ar": "💰 تجاري — المحاسبة وإدارة الأعمال", "en": "💰 Commercial — Accounting & Business"}, "value": "commercial"},
+      {"text": {"ar": "🏭 صناعي — الصناعة والتكنولوجيا التطبيقية", "en": "🏭 Industrial — Manufacturing & Applied Technology"}, "value": "industrial"}
+    ]
+  },
+
+  {
+    "id": "ob_high_track",
+    "showIf": {"questionId": "ob_school_stage", "value": 1},
+    "category": {"ar": "مسارك الحالي", "en": "Your Current Track"},
+    "text": {"ar": "ما هو مسارك الحالي في الثانوية؟", "en": "What is your current high school track?"},
+    "type": "single",
+    "options": [
+      {"text": {"ar": "🔬 علمي", "en": "🔬 Scientific"}, "value": "scientific"},
+      {"text": {"ar": "📖 أدبي", "en": "📖 Literary"}, "value": "literary"},
+      {"text": {"ar": "💰 تجاري", "en": "💰 Commercial"}, "value": "commercial"},
+      {"text": {"ar": "🏭 صناعي", "en": "🏭 Industrial"}, "value": "industrial"}
+    ]
+  }
+]

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html><head><title>Gemini API Key Test</title>
+<style>
+  body { font-family: monospace; background: #1a1a2e; color: #eee; padding: 2rem; }
+  .result { padding: 0.5rem 1rem; margin: 0.5rem 0; border-radius: 8px; }
+  .ok { background: #1b4332; border: 1px solid #2d6a4f; }
+  .fail { background: #3d1111; border: 1px solid #6b2020; }
+  .testing { background: #333; border: 1px solid #555; }
+  h1 { color: #00d4aa; }
+  button { padding: 1rem 2rem; background: #00d4aa; color: #000; border: none; border-radius: 8px; font-size: 1.1rem; cursor: pointer; font-weight: bold; }
+</style>
+</head><body>
+<h1>🔑 Gemini API Key Tester</h1>
+<p>Key: <code>AIzaSyDXV_7_3CL5I2MyLR80I4UcZj8SoGJ9lFU</code></p>
+<button onclick="runTests()">🚀 Test All Models</button>
+<div id="results" style="margin-top:1rem"></div>
+
+<script>
+const API_KEY = 'AIzaSyDXV_7_3CL5I2MyLR80I4UcZj8SoGJ9lFU';
+const MODELS = [
+  'gemini-2.0-flash',
+  'gemini-2.0-flash-lite', 
+  'gemini-1.5-flash',
+  'gemini-1.5-flash-latest',
+  'gemini-pro',
+  'gemini-1.5-pro',
+  'gemini-1.0-pro'
+];
+
+async function runTests() {
+  const box = document.getElementById('results');
+  box.innerHTML = '<p>Testing... please wait ⏳</p>';
+  let html = '';
+  let foundOne = false;
+
+  for (const model of MODELS) {
+    html += `<div class="result testing" id="r-${model}">⏳ Testing ${model}...</div>`;
+    box.innerHTML = html;
+
+    try {
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${API_KEY}`;
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: 'Say hi in Arabic in 3 words' }] }],
+          generationConfig: { maxOutputTokens: 20 }
+        })
+      });
+
+      if (res.ok) {
+        const data = await res.json();
+        const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (text) {
+          html = html.replace(
+            `<div class="result testing" id="r-${model}">⏳ Testing ${model}...</div>`,
+            `<div class="result ok" id="r-${model}">✅ <strong>${model}</strong> — WORKS! Response: "${text.trim()}"</div>`
+          );
+          foundOne = true;
+        } else {
+          html = html.replace(
+            `<div class="result testing" id="r-${model}">⏳ Testing ${model}...</div>`,
+            `<div class="result fail" id="r-${model}">❌ <strong>${model}</strong> — Empty response</div>`
+          );
+        }
+      } else {
+        const err = await res.json().catch(() => ({}));
+        html = html.replace(
+          `<div class="result testing" id="r-${model}">⏳ Testing ${model}...</div>`,
+          `<div class="result fail" id="r-${model}">❌ <strong>${model}</strong> — ${res.status}: ${err.error?.message || 'Failed'}</div>`
+        );
+      }
+    } catch (e) {
+      html = html.replace(
+        `<div class="result testing" id="r-${model}">⏳ Testing ${model}...</div>`,
+        `<div class="result fail" id="r-${model}">❌ <strong>${model}</strong> — Network error: ${e.message}</div>`
+      );
+    }
+    box.innerHTML = html;
+  }
+
+  if (foundOne) {
+    html += '<div class="result ok" style="margin-top:1rem;font-size:1.2rem">🎉 At least one model works! The AI chat should work in Masar+.</div>';
+  } else {
+    html += '<div class="result fail" style="margin-top:1rem;font-size:1.2rem">⚠️ No models work with this key. You may need to:<br>1. Enable "Generative Language API" in Google Cloud Console<br>2. Or create a new key at <a href="https://aistudio.google.com/apikey" style="color:#00d4aa">aistudio.google.com/apikey</a></div>';
+  }
+  box.innerHTML = html;
+}
+</script>
+</body></html>
